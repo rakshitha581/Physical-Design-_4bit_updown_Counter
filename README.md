@@ -28,6 +28,7 @@ Ensure the Synthesis for the target design is complete, and then open a terminal
 • For Innovus tool, a GUI opens, and the terminal also enters the Innovus command prompt, where the tool commands can be entered. 
 
 After importing the Design, Perform the following Physical Design stages:
+<img width="1920" height="1200" alt="Screenshot 2026-10-22 155013" src="https://github.com/user-attachments/assets/42805b40-2468-4c6f-b587-5311d458f4e4" />
 
 → Floor Planning 
 
@@ -55,7 +56,8 @@ o	An MMMC browser Pops Up.
 The order of adding the MMMC Objects is as follows. 
 
 1. Library Sets
-   
+   <img width="1920" height="1200" alt="Screenshot 2026-11-21 154847" src="https://github.com/user-attachments/assets/7f0d3dd9-4fca-40a0-a75d-0d0c74d8ae29" />
+
 2. RC Corners
  
 3. Delay Corners
@@ -72,25 +74,35 @@ Adding Liberty Files (slow.lib, fast.lib) under “Library Sets
 
 ### Fig.1 Add slow Library set
 
-• add fast.lib with a label Fast or any identifier of your own.
+
+<img width="747" height="385" alt="image" src="https://github.com/user-attachments/assets/f2f1c4b2-8e39-4ef1-9851-f2bb2866aba6" />
 
 ### Fig.2 Add fast Library set
+<img width="541" height="442" alt="image" src="https://github.com/user-attachments/assets/bd1648e6-fbb4-4071-8f0e-6a8a28b51446" />
 
-• Adding RC Corners can also be done in a similar process. The temperature value can be found under the corresponding liberty file. Also, cap table and RC Tech files can be added from Foundry where available.
 
 ### Fig.3 Add RC corner
 
-• Delay Corners are formed by combining Library Sets with RC Corners.
+<img width="1920" height="1200" alt="Screenshot 2026-11-21 155250" src="https://github.com/user-attachments/assets/76bead98-5e22-4ffd-8e81-8c42bca681ab" />
+
 
 ### Fig.4 Add Delay corner Max_delay & Min_delay
+
+<img width="1920" height="1200" alt="Screenshot 2026-11-21 155426" src="https://github.com/user-attachments/assets/e9dd9b04-eef6-4211-acfb-f3968c95fc11" />
+
+<img width="1920" height="1200" alt="Screenshot 2026-11-21 155632" src="https://github.com/user-attachments/assets/d5f5dd1d-f2ad-43d5-9f88-b469aacd4847" />
 
 • Similarly, SDC can be read under the MMMC Object of “Constraints”.
 
 ### Fig.5 SDC Constraint file
 
+<img width="1920" height="1200" alt="Screenshot 2026-11-21 161240" src="https://github.com/user-attachments/assets/54c816d2-2e6f-41dc-87b3-5adce63237af" />
+
 • Analysis Views are formed from combinations of SDC and Delay Corner.
 
 ### Fig.6 Add Analysis View Worstcase & Bestcase
+
+<img width="1920" height="1200" alt="Screenshot 2026-11-21 161240" src="https://github.com/user-attachments/assets/26a96d6f-e5bf-4509-a3e6-cbc8ebdeadd3" />
 
 • Once “Best” and “Worst” Analysis views are created, assign them to Setup and Hold.
 
@@ -110,6 +122,8 @@ In the Import Design window click the save option to save the Default.globals fi
 
 ### Fig.8 Core area
 
+<img width="1920" height="1200" alt="Screenshot 2026-11-30 162534" src="https://github.com/user-attachments/assets/7b58ec36-c1ef-4137-a601-e7e271cdae27" />
+
 • The internal area of the box is called “Core Area”. 
 
 • The horizontal lines running along the width of Core are “Standard Cell Rows”. Every alternate of them are marked indicating alternate VDD and VSS rows. 
@@ -117,6 +131,8 @@ In the Import Design window click the save option to save the Default.globals fi
 • This setup is called “Flipped Standard Cell Rows”.
 
 ### → Floorplan 
+
+<img width="1920" height="1200" alt="Screenshot 2026-11-30 162534" src="https://github.com/user-attachments/assets/479026e4-1969-4bc1-9f52-ce859aed8649" />
 
 #### Steps under Floorplan : 
 
@@ -172,11 +188,20 @@ Under Connect Global Net Connects, we create two pins, one for VDD and one for V
 
 • After the Special Route is complete, all the Standard Cell Rows turn to the Color coded for Metal 1 
 
+<img width="1920" height="1200" alt="Screenshot 2026-12-03 154338" src="https://github.com/user-attachments/assets/27a4fdb4-4bc1-4829-81a2-af673befc689" />
+
 ### Fig.10 Power plan 
+
+
+<img width="1920" height="1200" alt="Screenshot 2026-12-03 161439" src="https://github.com/user-attachments/assets/156b1d16-9c52-40d3-8302-7f437bc5ca5c" />
+
 
 The complete Power Planning process makes sure Every Standard Cell receives enough power to operate smoothly.
 
 #### → Placement 
+
+<img width="1920" height="1200" alt="Screenshot 2026-12-03 161602" src="https://github.com/user-attachments/assets/2d87c810-b449-448d-a71c-ff2c8667dbe6" />
+
 
 1. The Placement stage deals with Placing of Standard Cells as well as Pins.
     
@@ -185,6 +210,8 @@ The complete Power Planning process makes sure Every Standard Cell receives enou
 • All the Standard Cells and Pins are placed as per the communication between them, i.e., Two communicating Cells are placed as close as possible so that shorter Net lengths can be used for connections as Shorter Net Lengths enable Better Timing Results.
 
 ### Fig.11 Placement of standard Cells 
+
+<img width="1920" height="1200" alt="Screenshot 2026-12-03 161627" src="https://github.com/user-attachments/assets/e4c0e9d7-b553-44f9-899a-719eac652697" />
 
 • You can toggle the Layer Visibility from the list on the Right. The List of Layers available are shown on the right under “Layer” tab with colour coding.
 
